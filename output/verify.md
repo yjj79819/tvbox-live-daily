@@ -1,33 +1,33 @@
 # 地址可用性验证
 
-生成时间：2026-12-14 08:29:19　仓库：`yjj79819/tvbox-live-daily`　分支：`main`
+生成时间：2026-12-16 08:55:49　仓库：`yjj79819/tvbox-live-daily`　分支：`main`
 
 ## 结论
 
-- **最快可用通道：gh-proxy.com**，平均 0.14s
+- **最快可用通道：直连**，平均 0.11s
 - 可用通道 4 / 5
 
 ## 通道排名
 
 | 通道 | 可用文件 | 平均耗时 | 覆盖率 |
 |---|---|---|---|
+| 直连 | 4/4 | 0.11s | 100% |
 | gh-proxy.com | 4/4 | 0.14s | 100% |
-| 直连 | 4/4 | 0.18s | 100% |
-| ghfast.top | 4/4 | 0.3s | 100% |
-| jsDelivr | 4/4 | 0.37s | 100% |
-| ghproxy.net | 0/4 | 0.0s | 0% |
+| jsDelivr | 4/4 | 0.45s | 100% |
+| ghproxy.net | 4/4 | 4.52s | 100% |
+| ghfast.top | 0/4 | 0.0s | 0% |
 
 ## live.txt
 
-本地文件：32053 字节，sha256 前 12 位 `c31402274836`
+本地文件：28209 字节，sha256 前 12 位 `01fc8ec96a89`
 
 | 通道 | 结论 | 状态码 | 耗时 | 大小 | 内容与本地 | 备注 |
 |---|---|---|---|---|---|---|
-| 直连 | 可用 | 200 | 0.15s | 32053B | 一致 |  |
-| ghproxy.net | 不可达 | 0 | 15.37s | 0B | - | 连接超时/被重置 |
-| ghfast.top | 可用 | 200 | 0.48s | 32053B | 一致 |  |
-| gh-proxy.com | 可用 | 200 | 0.27s | 32053B | 一致 |  |
-| jsDelivr | 可用 | 200 | 0.37s | 32053B | 一致 |  |
+| 直连 | 可用 | 200 | 0.12s | 28209B | 一致 |  |
+| ghproxy.net | 可用 | 200 | 6.16s | 28209B | 一致 |  |
+| ghfast.top | 不可达 | 0 | 0.05s | 0B | - | 连接超时/被重置 |
+| gh-proxy.com | 可用 | 200 | 0.22s | 28209B | 一致 |  |
+| jsDelivr | 可用 | 200 | 0.42s | 28209B | 一致 |  |
 
 ## tvbox_live.json
 
@@ -35,39 +35,39 @@
 
 | 通道 | 结论 | 状态码 | 耗时 | 大小 | 内容与本地 | 备注 |
 |---|---|---|---|---|---|---|
-| 直连 | 可用 | 200 | 0.13s | 1046B | 一致 |  |
-| ghproxy.net | 不可达 | 0 | 15.33s | 0B | - | 连接超时/被重置 |
-| ghfast.top | 可用 | 200 | 0.35s | 1046B | 一致 |  |
-| gh-proxy.com | 可用 | 200 | 0.21s | 1046B | 一致 |  |
-| jsDelivr | 可用 | 200 | 0.32s | 1046B | 一致 |  |
+| 直连 | 可用 | 200 | 0.1s | 1046B | 一致 |  |
+| ghproxy.net | 可用 | 200 | 3.96s | 1046B | 一致 |  |
+| ghfast.top | 不可达 | 0 | 0.05s | 0B | - | 连接超时/被重置 |
+| gh-proxy.com | 可用 | 200 | 0.17s | 1046B | 一致 |  |
+| jsDelivr | 可用 | 200 | 0.44s | 1046B | 一致 |  |
 
 ## live_ipv6.txt
 
-本地文件：90516 字节，sha256 前 12 位 `1bff6ac44af4`
+本地文件：95300 字节，sha256 前 12 位 `a9311ea5573f`
 
 | 通道 | 结论 | 状态码 | 耗时 | 大小 | 内容与本地 | 备注 |
 |---|---|---|---|---|---|---|
-| 直连 | 可用 | 200 | 0.15s | 90516B | 一致 |  |
-| ghproxy.net | 不可达 | 502 | 3.39s | 559B | - | HTTP502 |
-| ghfast.top | 可用 | 200 | 0.21s | 90516B | 一致 |  |
-| gh-proxy.com | 可用 | 200 | 0.03s | 90516B | 一致 |  |
-| jsDelivr | 可用 | 200 | 0.31s | 90516B | 一致 |  |
+| 直连 | 可用 | 200 | 0.13s | 95300B | 一致 |  |
+| ghproxy.net | 可用 | 200 | 3.93s | 95300B | 一致 |  |
+| ghfast.top | 不可达 | 0 | 0.06s | 0B | - | 连接超时/被重置 |
+| gh-proxy.com | 可用 | 200 | 0.09s | 95300B | 一致 |  |
+| jsDelivr | 可用 | 200 | 0.44s | 95300B | 一致 |  |
 
 ## live.m3u
 
-本地文件：35122 字节，sha256 前 12 位 `e264217fed98`
+本地文件：29459 字节，sha256 前 12 位 `eab694f8688e`
 
 | 通道 | 结论 | 状态码 | 耗时 | 大小 | 内容与本地 | 备注 |
 |---|---|---|---|---|---|---|
-| 直连 | 可用 | 200 | 0.28s | 35122B | 一致 |  |
-| ghproxy.net | 不可达 | 502 | 0.15s | 559B | - | HTTP502 |
-| ghfast.top | 可用 | 200 | 0.16s | 35122B | 一致 |  |
-| gh-proxy.com | 可用 | 200 | 0.03s | 35122B | 一致 |  |
-| jsDelivr | 可用 | 200 | 0.48s | 35122B | 一致 |  |
+| 直连 | 可用 | 200 | 0.1s | 29459B | 一致 |  |
+| ghproxy.net | 可用 | 200 | 4.01s | 29459B | 一致 |  |
+| ghfast.top | 不可达 | 0 | 0.01s | 0B | - | 连接超时/被重置 |
+| gh-proxy.com | 可用 | 200 | 0.08s | 29459B | 一致 |  |
+| jsDelivr | 可用 | 200 | 0.51s | 29459B | 一致 |  |
 
 ## TVBox 该填哪个地址
 
-- live.txt：`https://gh-proxy.com/https://raw.githubusercontent.com/yjj79819/tvbox-live-daily/main/output/live.txt`
-- tvbox_live.json：`https://gh-proxy.com/https://raw.githubusercontent.com/yjj79819/tvbox-live-daily/main/output/tvbox_live.json`
+- live.txt：`https://raw.githubusercontent.com/yjj79819/tvbox-live-daily/main/output/live.txt`
+- tvbox_live.json：`https://raw.githubusercontent.com/yjj79819/tvbox-live-daily/main/output/tvbox_live.json`
 
 > 「假可用」指返回 200 但内容不对（拿到了 HTML 错误页），不能算能用。
